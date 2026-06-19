@@ -38,7 +38,7 @@ const Hero = () => {
       {/* Hero Content */}
       <div
         className="relative z-20 grid grid-cols-1 md:grid-cols-2
-       gap-10 items-center max-w-6xl mx-auto"
+       gap-20 items-center max-w-6xl mx-auto"
       >
         {/* LEFT COLUMN */}
         <div className="content-left flex flex-col gap-6 text-center lg:text-left animate-slide-up-fade">
